@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+The implementation plan must comply with the following constitutional principles:
+- All features must originate from detailed Markdown specifications
+- Code generation is handled exclusively by Claude Code; no manual code writing is permitted
+- The app uses in-memory storage (e.g., lists or dictionaries) for tasks
+- Keep the structure clean, modular, and adherent to Python best practices (PEP 8)
+- Use Python 3.13+ and employ UV for package management
+- Integrate Spec-Kit Plus for development workflow automation
 
 ## Project Structure
 

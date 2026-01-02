@@ -1,55 +1,47 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: N/A → 1.0.0
+Modified principles: N/A (new constitution)
+Added sections: Core Principles (6), Technology Constraints, Development Workflow
+Removed sections: None
+Templates requiring updates:
+- .specify/templates/plan-template.md ✅ updated
+- .specify/templates/spec-template.md ✅ updated
+- .specify/templates/tasks-template.md ✅ updated
+- .specify/templates/commands/sp.constitution.md ✅ updated
+Follow-up TODOs: None
+-->
+# Todo In-Memory Python Console App Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development
+All features must originate from detailed Markdown specifications. Code generation is handled exclusively by Claude Code; no manual code writing is permitted. Refine specs iteratively until the output is correct.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Simplicity and Modularity
+The app uses in-memory storage (e.g., lists or dictionaries) for tasks. Keep the structure clean, modular, and adherent to Python best practices (PEP 8).
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Technology Constraints
+Use Python 3.13+. Employ UV for package management. Integrate Spec-Kit Plus for development workflow automation.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. No Manual Code Writing
+Code generation is handled exclusively by Claude Code based on specifications. Refine specs iteratively until the output is correct. This ensures consistency and reduces human error.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. In-Memory Storage
+Use in-memory data structures (lists, dictionaries) for task storage. This keeps the implementation simple and focused on demonstrating spec-driven development principles without database complexity.
 
-### [PRINCIPLE_6_NAME]
+### VI. Command-Line Interface
+Build a clean, intuitive command-line interface that allows users to add, view, update, and delete tasks. The interface should be user-friendly and provide clear feedback.
 
+## Technology Constraints
 
-[PRINCIPLE__DESCRIPTION]
+The project must use Python 3.13+ as the primary programming language. Package management must be handled with UV for dependency resolution and virtual environment management. The project must integrate with Spec-Kit Plus for specification-driven development workflows. No external databases or persistent storage systems are allowed - only in-memory data structures.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+All development follows a strict spec-driven approach where requirements are first documented in Markdown specifications before any code generation occurs. The development cycle involves: (1) Write/Refine Specification, (2) Generate Code with Claude Code, (3) Test Implementation, (4) Iterate as needed. Code reviews must verify compliance with the constitution principles and specification adherence.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices for this project. All amendments must be documented with clear rationale and approved by project stakeholders. The constitution requires verification during code reviews and PR approvals. Any deviation from these principles must be justified with a clear business case and approved through the proper channels.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-02 | **Last Amended**: 2026-01-02

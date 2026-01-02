@@ -4,6 +4,7 @@
 **Created**: [DATE]  
 **Status**: Draft  
 **Input**: User description: "$ARGUMENTS"
+**Constitution Compliance**: All features must originate from detailed Markdown specifications per constitution
 
 ## User Scenarios & Testing *(mandatory)*
 
